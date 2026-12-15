@@ -3,7 +3,7 @@
 
 package:
   name: r-rredlist
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1c91521c1c98996f8d6987930eb1291d9c7a131a6def9b4bac1469f1343645bf
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
